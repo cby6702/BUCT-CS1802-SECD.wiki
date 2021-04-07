@@ -1,1 +1,1 @@
-Welcome to the BUCT-CS1802-SECD wiki!
+各组项目周记单独成一个md文件，标记日期，陆续编辑添加
